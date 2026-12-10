@@ -277,7 +277,13 @@
  },
  "rbi_watch": {
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
-  "items": []
+  "items": [
+   {
+    "title": "Developments in India’s Balance of Payments for the Month of October 2026",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+    "date": "Thu, 10 Dec 2026 17:30:00"
+   }
+  ]
  },
- "fetched_at": "2026-12-07 14:03 UTC"
+ "fetched_at": "2026-12-10 18:48 UTC"
 }
